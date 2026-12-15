@@ -1,4 +1,5 @@
 <img align="right" src="https://img.shields.io/badge/CISSP-Certified-0a5c36?style=for-the-badge" alt="CISSP" />
+<a href="https://discord.gg/TGh8Ww2acj"><img align="right" src="https://img.shields.io/badge/Discord-The_Abyss-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join The Abyss on Discord" /></a>
 
 # Hi, I'm Kara 👋
 
@@ -70,11 +71,12 @@ An old protocol I'm fond of, rebuilt a few different ways.
 
 ### 📬 Come say hi
 
-I like hearing from people — about the projects, about something you're building, or about a dataset you wish existed.
+I like hearing from people — about the projects, about something you're building, or about a dataset you wish existed. Each project above also has its own thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
 
 **Email** · [kara@soulstone.org](mailto:kara@soulstone.org)  
 **Signal** · `kara.01`  
 **Blog** · [karazajac.io](https://karazajac.io)  
-**YouTube** · [@Kara_Zajac](https://www.youtube.com/@Kara_Zajac)
+**YouTube** · [@Kara_Zajac](https://www.youtube.com/@Kara_Zajac)  
+**Discord** · [The Abyss](https://discord.gg/TGh8Ww2acj)
 
 <sub>Opinions are my own.</sub>
